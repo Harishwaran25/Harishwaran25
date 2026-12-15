@@ -112,19 +112,19 @@ Fault-tolerant, AI-assisted pipelines for monitoring, detection, and automation 
 
 ## 🚀 Featured Projects
 
-- **[MediSense](https://github.com/Harishwaran25)** — Contactless patient safety monitoring system: fall, agitation, unconsciousness, and posture-change detection across 6 modules using MediaPipe pose tracking + YOLO. Rolling-window smoothing and a 3-stage confirmation state machine cut false alarms by 27%; non-blocking Hugging Face emotion-detection thread with zero added latency; refactored into a production-style package with a pytest suite.
+- **[MediSense](https://github.com/Harishwaran25/Medisense)** — Contactless patient safety monitoring system: fall, agitation, unconsciousness, and posture-change detection across 6 modules using MediaPipe pose tracking + YOLO. Rolling-window smoothing and a 3-stage confirmation state machine cut false alarms by 27%; non-blocking Hugging Face emotion-detection thread with zero added latency; refactored into a production-style package with a pytest suite.
   `Python` `OpenCV` `YOLO` `MediaPipe` `Hugging Face` `pytest`
 
 - **UVDS Autonomous Navigation Robot** *(Spotless AI Robotics)* — Deployed a ROS2 AI-powered autonomous robot for non-touch UV-C hospital disinfection. Configured and tuned a SLAM Toolbox mapping/localization pipeline, validated navigation ahead of live runs in RViz, and diagnosed mapping drift and Nav2-stack issues during real-world commissioning across 4 hospital sites.
   `ROS2` `SLAM Toolbox` `Nav2` `RViz` `Linux`
 
-- **[Swarm Robotics using ROS2](https://github.com/Harishwaran25)** — 2-robot swarm system focused on inter-robot communication, coordination, and scalability; ROS2 nodes/topics/services for distributed control, formation control, task allocation, and cooperative navigation — ~90% successful task completion in simulation.
+- **[Swarm Robotics using ROS2](https://github.com/Harishwaran25/mybot)** — 2-robot swarm system focused on inter-robot communication, coordination, and scalability; ROS2 nodes/topics/services for distributed control, formation control, task allocation, and cooperative navigation — ~90% successful task completion in simulation.
   `ROS2` `Python`
 
-- **Crime Detection using YOLO** *(Real-time Surveillance)* — Python-based AI surveillance system for real-time detection of weapons, suspicious objects, and unusual activity using YOLOv5 + OpenCV + TensorFlow on a custom-labelled dataset; lightweight edge-inference version deployed on Raspberry Pi, 90%+ accuracy in controlled tests.
+- **[Crime Detection using YOLO](https://github.com/Harishwaran25/weapon-detection-yolo)** *(Real-time Surveillance)* — Python-based AI surveillance system for real-time detection of weapons, suspicious objects, and unusual activity using YOLOv5 + OpenCV + TensorFlow on a custom-labelled dataset; lightweight edge-inference version deployed on Raspberry Pi, 90%+ accuracy in controlled tests.
   `Python` `YOLOv5` `OpenCV` `TensorFlow` `Raspberry Pi`
 
-- **Multipurpose Agri-Bot** — Modular autonomous agricultural robot (Fusion 360) for ploughing, irrigation, and spraying, with IoT-based remote controls and an Arduino control system; reduced manual labour by 60% in prototype field testing.
+- **[Multipurpose Agri-Bot](https://github.com/Harishwaran25/Multipurpose-Agri-bot)** — Modular autonomous agricultural robot (Fusion 360) for ploughing, irrigation, and spraying, with IoT-based remote controls and an Arduino control system; reduced manual labour by 60% in prototype field testing.
   `Fusion 360` `Arduino` `IoT`
 
 ---

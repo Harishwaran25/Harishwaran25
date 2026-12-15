@@ -131,7 +131,7 @@ Fault-tolerant, AI-assisted pipelines for monitoring, detection, and automation 
 
 ## 💼 Work Experience
 
-- **Robotics Intern — Spotless AI Robotics** *(Jan 2026 – Present)*: Deployed and validated ROS2 UV disinfection robots across 4 sites; tuned SLAM Toolbox mapping/localization (−15% drift); resolved recurring Nav2 planner failures across 6+ field trials (+20% routing reliability); validated full-coverage disinfection routing across ~2,000 sq. ft/session.
+- **Robotics Intern — Spotless AI Robotics** *(Jun 2026 – Dec 2026)*: Deployed and validated ROS2 UV disinfection robots across 4 sites; tuned SLAM Toolbox mapping/localization (−15% drift); resolved recurring Nav2 planner failures across 6+ field trials (+20% routing reliability); validated full-coverage disinfection routing across ~2,000 sq. ft/session.
 - **IoT Intern — Apex I Sys** *(Jun 2025)*: Built a real-time Raspberry Pi surveillance system (~85% detection accuracy, sub-5s alerting) with Python event-detection logic across 2 notification channels.
 - **CAD Designer — Karthikesh Robotics Pvt Ltd** *(Jan–Feb 2025)*: Designed and modelled 10+ mechanical components/assemblies in Fusion 360 and SolidWorks; reduced material usage by ~12% and cut prototype iteration time by 2 days/cycle across 3 projects.
 
